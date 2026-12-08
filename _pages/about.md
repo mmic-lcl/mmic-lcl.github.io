@@ -19,7 +19,7 @@ I received the master and PhD degrees from Anhui University at Jun. 2013 and Jun
 News
 ======
 
-[2026-12] Four papers were accepted by AAAI
+[2026-12] Four papers were accepted by AAAI 2027
 
 [2026-11] One additional papers were selected as ESI Highly Cited Paper, bring the total to 13
 
