@@ -52,6 +52,10 @@ Andong Lu, Yuanzhi Guo, Kunpeng Wang, **Chenglong Li***, Jin Tang, and Bin Luo. 
 
 Lei Liu, **Chenglong Li***, Andong Lu, Yabin Zhu, Shoufei Han, Xinye Cai, and Changhe Li\*. Unveiling the Power of Multi-modal Template Update in RGBT Tracking. IEEE Transactions on Image Processing (**T-IP**), 2026.
 
+Aihua Zheng, Jie Zhen, **Chenglong Li***, Jiaxiang Wang, and Jin Tang. Mixture of Enhanced-View Experts for Multi-Query Vehicle ReID and A Large-Scale Benchmark. IEEE Transactions on Image Processing (**T-IP**), 2026.
+
+Jiandong Jin, **Chenglong Li***, IEEE, Xiao Wang\*, and Jin Tang. Structural Relation Enhancement for Open-Vocabulary Pedestrian Attribute Recognition. IEEE Transactions on Image Processing (**T-IP**), 2026.
+
 Yifei Deng, **Chenglong Li***, Zhengyu Chen, Zihen Xu, and Jin Tang. Decoupled Cross-Modal Alignment Network for Text-RGBT Person Retrieval and A High-Quality Benchmark. Information Fusion (**INFFUS**), 2026.
 
 Yun Xiao, Qi Li, Lei Liu, and **Chenglong Li***. Cross-modal Guiding Attention for RGBT Tracking. Information Fusion (**INFFUS**), 2026.
