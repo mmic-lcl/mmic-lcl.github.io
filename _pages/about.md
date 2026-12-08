@@ -21,7 +21,7 @@ News
 
 [2026-12] Four papers were accepted by AAAI 2027
 
-[2026-11] One additional papers were selected as ESI Highly Cited Paper, bring the total to 13
+[2026-11] One additional paper was selected as ESI Highly Cited Paper, bring the total to 13
 
 [2026-11] One paper was accepted by TIP
 
