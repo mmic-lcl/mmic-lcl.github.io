@@ -54,7 +54,7 @@ Lei Liu, **Chenglong Li***, Andong Lu, Yabin Zhu, Shoufei Han, Xinye Cai, and Ch
 
 Aihua Zheng, Jie Zhen, **Chenglong Li***, Jiaxiang Wang, and Jin Tang. Mixture of Enhanced-View Experts for Multi-Query Vehicle ReID and A Large-Scale Benchmark. IEEE Transactions on Image Processing (**T-IP**), 2026.
 
-Jiandong Jin, **Chenglong Li***, IEEE, Xiao Wang\*, and Jin Tang. Structural Relation Enhancement for Open-Vocabulary Pedestrian Attribute Recognition. IEEE Transactions on Image Processing (**T-IP**), 2026.
+Jiandong Jin, **Chenglong Li***, Xiao Wang\*, and Jin Tang. Structural Relation Enhancement for Open-Vocabulary Pedestrian Attribute Recognition. IEEE Transactions on Image Processing (**T-IP**), 2026.
 
 Yifei Deng, **Chenglong Li***, Zhengyu Chen, Zihen Xu, and Jin Tang. Decoupled Cross-Modal Alignment Network for Text-RGBT Person Retrieval and A High-Quality Benchmark. Information Fusion (**INFFUS**), 2026.
 
