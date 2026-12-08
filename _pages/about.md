@@ -19,6 +19,16 @@ I received the master and PhD degrees from Anhui University at Jun. 2013 and Jun
 News
 ======
 
+[2026-12] Four papers were accepted by AAAI
+
+[2026-11] One additional papers were selected as ESI Highly Cited Paper, bring the total to 13
+
+[2026-11] One paper was accepted by TIP
+
+[2026-10] 入选“全球前2%顶尖科学家”终身科学影响力榜单，连续五年入选“全球前2%顶尖科学家”年度科学影响力榜单（World Top 2% Scientists, Elsevier and Stanford University）
+
+[2026-10] One paper was accepted by TIP
+
 [2026-09] Two additional papers were selected as ESI Highly Cited Paper, bring the total to 12
 
 [2026-09] Two papers were accepted by TCSVT
