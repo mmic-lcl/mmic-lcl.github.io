@@ -6,6 +6,16 @@ permalink: /publications/
 
 Note: * indicates that I am the corresponding author.
 
+### 2027
+
+Jiandong Jin, **Chenglong Li***, Lei Liu, Andong Lu, Bo Xie, and Jin Tang. Point-based Hybrid Graph Learning for Unaligned RGBT Tracking. AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+Shucheng Jin, Zhaodong Ding, **Chenglong Li***, Ziming Wang, Shuanghong Shen, and Shijin Wang. Towards Multimodal and Cross-platform Consistent Representations: A Predictive Learning Approach for Dynamic RGBT Tracking. AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+Aihua Zheng, Li Zhang, Xixi Wan, Zi Wang, and **Chenglong Li***. Frequency-Decoupled Causal Intervention Learning for Aerial-Ground Person Re-Identification. AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+Jiangong Xu, Weibao Xue, Zhicheng Zhao, Jinquan Yan, **Chenglong Li**, and Jin Tang. GeoRBR: Regional Bridge Representation Learning for Robust Cross-Modal Geospatial Registration. AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
 ### 2026
 
 Jiandong Jin, **Chenglong Li***, Hao Feng, Andong Lu, Lili Huang\*, and Jin Tang. Progressive Multi-cue Alignment for Unaligned RGBT Tracking. IEEE Conference on Computer Vision and Pattern Recognition (**CVPR**), 2026.
@@ -200,7 +210,7 @@ Zhicheng Zhao, Chun Wang, **Chenglong Li***, Yong Zhang, and Jin Tang. Modality 
 
 Yabin Zhu, Xingle Zhao, **Chenglong Li***, Jin Tang, and Zhixiang Huang. Long-term Motion Assisted Remote Sensing Object Tracking. IEEE Transactions on Geoscience and Remote Sensing (**T-GRS**), 62: 5407514, 2024.
 
-Zhicheng Zhao, Jiaxin Du, **Chenglong Li**, Xiang Fang, Yun Xiao, and Jin Tang. Dense Tiny Object Detection: A Scene Context Guided Approach and A Unified Benchmark. IEEE Transactions on Geoscience and Remote Sensing (**T-GRS**), 62: 5606913, 2024.
+Zhicheng Zhao, Jiaxin Du, **Chenglong Li**, Xiang Fang, Yun Xiao, and Jin Tang. Dense Tiny Object Detection: A Scene Context Guided Approach and A Unified Benchmark. IEEE Transactions on Geoscience and Remote Sensing (**T-GRS**), 62: 5606913, 2024. ($\color{#FF0000}{ESI\ Highly\ Cited\ Paper}$)
 
 Yabin Zhu, **Chenglong Li***, Xiao Wang, Jin Tang, and Zhixiang Huang. RGBT Tracking via Progressive Fusion Transformer with Dynamically Guided Learning. IEEE Transactions on Circuits and Systems for Video Technology (**T-CSVT**), 34(9): 8722-8735, 2024.
 
