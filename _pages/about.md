@@ -23,15 +23,15 @@ News
 
 [2026-11] One additional paper was selected as ESI Highly Cited Paper, bring the total to 13
 
-[2026-11] One paper was accepted by TIP
+[2026-11] One paper was accepted by IEEE TIP
 
 [2026-10] 入选“全球前2%顶尖科学家”终身科学影响力榜单，连续五年入选“全球前2%顶尖科学家”年度科学影响力榜单（World Top 2% Scientists, Elsevier and Stanford University）
 
-[2026-10] One paper was accepted by TIP
+[2026-10] One paper was accepted by IEEE TIP
 
 [2026-09] Two additional papers were selected as ESI Highly Cited Paper, bring the total to 12
 
-[2026-09] Two papers were accepted by TCSVT
+[2026-09] Two papers were accepted by IEEE TCSVT
 
 [2026-09] One paper was accepted by PR
 
@@ -41,13 +41,13 @@ News
 
 [2026-08] One paper was accepted by SCIS
 
-[2026-07] One paper was accepted by TIP
+[2026-07] One paper was accepted by IEEE TIP
 
 [2026-07] One paper was accepted by ACM MM
 
-[2026-07] One paper was accepted by TCSVT
+[2026-07] One paper was accepted by IEEE TCSVT
 
-[2026-07] One paper was accepted by TGRS
+[2026-07] One paper was accepted by IEEE TGRS
 
 [2026-06] One paper was accepted by IJCV
 
