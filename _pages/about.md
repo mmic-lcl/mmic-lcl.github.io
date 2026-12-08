@@ -25,7 +25,7 @@ News
 
 [2026-11] One paper was accepted by IEEE TIP
 
-[2026-10] 入选“全球前2%顶尖科学家”终身科学影响力榜单，连续五年入选“全球前2%顶尖科学家”年度科学影响力榜单（World Top 2% Scientists, Elsevier and Stanford University）
+[2026-10] 连续两年入选“全球前2%顶尖科学家”终身科学影响力榜单，连续五年入选“全球前2%顶尖科学家”年度科学影响力榜单（World Top 2% Scientists, Elsevier and Stanford University）
 
 [2026-10] One paper was accepted by IEEE TIP
 
